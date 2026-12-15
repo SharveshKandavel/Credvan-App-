@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="42" height="37.9432" viewBox="0 0 42 37.9432" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="chat-icon">
+<path id="Rear message" d="M17 1H37C39.6667 1 41 2.33333 41 5V17C41 19.6667 39.6667 21 37 21H36V26L30 21H17C14.3333 21 13 19.6667 13 17V5C13 2.33333 14.3333 1 17 1Z" fill="#091E6B" stroke="#D8DEE8" stroke-width="2" stroke-linecap="round"/>
+<path id="Front message" d="M5 11H25C27.6667 11 29 12.3333 29 15V27C29 29.6667 27.6667 31 25 31H12L5 36V31C2.33333 31 1 29.6667 1 27V15C1 12.3333 2.33333 11 5 11Z" fill="#091E6B" stroke="#D8DEE8" stroke-width="2" stroke-linecap="round"/>
+</g>
+</svg>
